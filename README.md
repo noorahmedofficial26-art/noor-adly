@@ -17,4 +17,4 @@ currently focusing on **AI Engineering** and building applications on top of lar
 - Email: noorahmed.official26@gmail.com
 
 ---
-📌 My learning exercises are in [learning-journey](https://github.com/YOUR-USERNAME/learning-journey)
+📌 My learning exercises are in [learning-journey](https://github.com/noorahmedofficial26-art/learning-journey)
