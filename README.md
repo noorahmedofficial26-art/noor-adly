@@ -16,5 +16,3 @@ currently focusing on **AI Engineering** and building applications on top of lar
 - LinkedIn: [My LinkedIn](https://www.linkedin.com/in/noor-ahmed-55726b365/)
 - Email: noorahmed.official26@gmail.com
 
----
-📌 My learning exercises are in [learning-journey](https://github.com/noorahmedofficial26-art/learning-journey)
